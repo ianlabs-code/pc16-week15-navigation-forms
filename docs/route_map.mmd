@@ -1,0 +1,4 @@
+flowchart TD
+    A[Registration Form\nRoute: /\nFull Name + Email Address] -->|Submit; validation passes\nNavigator.pushNamed('/confirmation')| B[Confirmation\nRoute: /confirmation\nDisplay name + email]
+    B -->|Back to Form\nNavigator.pop(context)| A
+    A -.->|Validation fails\nShow field errors; stay on form| A
